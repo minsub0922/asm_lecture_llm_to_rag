@@ -1,0 +1,16 @@
+{
+  "title": "Retrieval Methods Comparison for RAG Systems",
+  "headers": ["Method", "Strengths", "Limitations", "Best For", "Current Status"],
+  "rows": [
+    ["Keyword Search (BM25)", "Fast, interpretable, no embedding needed", "Fails on semantic gaps, brittleness", "Exact matching, simple queries", "Foundational"],
+    ["Vector Search (Dense)", "Semantic understanding, context-aware", "Requires embeddings, higher compute cost", "Complex queries, semantic similarity", "Production"],
+    ["Hybrid (Vector + Keyword)", "Combines strengths of both methods", "More complex, moderate overhead", "Balanced retrieval across domains", "Production"],
+    ["Lexical + Reranking", "Efficient first pass, then scoring", "Two-stage process adds latency", "Large document sets, cost optimization", "Active"],
+    ["Knowledge Graph Traversal", "Structured relationships, explicit reasoning", "Requires KG construction, sparse coverage", "Domain-specific queries, entity reasoning", "Emerging"],
+    ["GraphRAG", "End-to-end graph-based retrieval", "Higher setup complexity, tuning needed", "Complex multi-hop questions", "Active Research"],
+    ["ColBERT (Late Interaction)", "Token-level matching with scalability", "Moderate complexity, moderate latency", "Fine-grained relevance, large scales", "Research"],
+    ["Dense Passage Retrieval (DPR)", "High-quality embeddings, end-to-end trained", "Requires training data, query-passage mismatch", "Open-domain QA, well-defined queries", "Production"],
+    ["Corrective Augmented Generation (CAG)", "Intelligent retrieval with correction loop", "Adds feedback overhead", "Iterative refinement, complex reasoning", "Emerging"],
+    ["LLM Wiki (Adaptive Retrieval)", "Context-aware retrieval routing", "Requires LLM calls for routing", "Multi-document complex tasks", "Frontier"]
+  ]
+}

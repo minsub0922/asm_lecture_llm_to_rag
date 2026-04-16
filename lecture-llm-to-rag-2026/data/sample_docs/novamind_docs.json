@@ -1,0 +1,162 @@
+[
+  {
+    "id": "doc_001",
+    "title": "NovaMind Founded: Revolutionary AI Platform Launches",
+    "content": "NovaMind, a newly founded AI company led by CEO Sarah Chen and CTO Marcus Rivera, announced its launch in 2023. The company focuses on developing next-generation large language models and retrieval-augmented generation systems. NovaMind's mission is to make advanced AI accessible and transparent to enterprises worldwide.",
+    "category": "company",
+    "date": "2023-03-15",
+    "entities": ["NovaMind", "Sarah Chen", "Marcus Rivera"]
+  },
+  {
+    "id": "doc_002",
+    "title": "Introducing NovaSearch: Enterprise Search Reimagined",
+    "content": "NovaMind released NovaSearch, its flagship product that combines vector embeddings with knowledge graph traversal for superior enterprise search capabilities. NovaSearch integrates with existing document management systems and supports 25+ languages. The system achieved 94% precision on internal benchmarks and is already deployed at 15 enterprise customers including HealthFirst and DataBridge partners.",
+    "category": "product",
+    "date": "2023-08-20",
+    "entities": ["NovaMind", "NovaSearch", "HealthFirst", "DataBridge", "vector embeddings", "knowledge graph"]
+  },
+  {
+    "id": "doc_003",
+    "title": "NovaChat: Conversational AI for Customer Support",
+    "content": "The NovaMind team announced NovaChat, a conversational AI system designed specifically for enterprise customer support workflows. NovaChat leverages retrieval-augmented generation to provide accurate, grounded responses backed by company knowledge bases. Early deployments show 40% reduction in support ticket resolution time and 92% customer satisfaction scores.",
+    "category": "product",
+    "date": "2024-01-10",
+    "entities": ["NovaMind", "NovaChat", "retrieval-augmented generation", "customer support"]
+  },
+  {
+    "id": "doc_004",
+    "title": "Sarah Chen Named CEO of NovaMind",
+    "content": "Sarah Chen, previously VP of AI at CloudScale, was appointed CEO of NovaMind in early 2023. Chen brings 12 years of experience in machine learning systems and has published 8 papers on efficient neural architecture search. Her leadership has guided NovaMind through two successful funding rounds and expansion into 10 new markets.",
+    "category": "team",
+    "date": "2023-02-01",
+    "entities": ["Sarah Chen", "NovaMind", "CloudScale", "CEO"]
+  },
+  {
+    "id": "doc_005",
+    "title": "Marcus Rivera: Technical Visionary Behind NovaMind's Architecture",
+    "content": "Marcus Rivera serves as Chief Technology Officer at NovaMind and is responsible for the company's core platform architecture. Previously at DataBridge, Rivera designed distributed systems processing 500TB+ of data daily. His work on efficient transformer optimization has become foundational to NovaMind's model performance and cost efficiency gains.",
+    "category": "team",
+    "date": "2023-03-10",
+    "entities": ["Marcus Rivera", "NovaMind", "DataBridge", "CTO", "transformers"]
+  },
+  {
+    "id": "doc_006",
+    "title": "Dr. Aisha Patel Joins NovaMind as Head of Research",
+    "content": "Dr. Aisha Patel joined NovaMind as Head of Research in 2024, bringing expertise in information retrieval and knowledge graphs. Patel previously led the research team at a major tech foundation and has published extensively on vector similarity search and graph neural networks. Under her leadership, NovaMind's research team has grown to 12 PhDs.",
+    "category": "team",
+    "date": "2024-02-15",
+    "entities": ["Dr. Aisha Patel", "NovaMind", "Head of Research", "information retrieval", "knowledge graphs"]
+  },
+  {
+    "id": "doc_007",
+    "title": "Strategic Partnership: NovaMind and CloudScale Integration",
+    "content": "NovaMind announced a strategic partnership with CloudScale to integrate NovaSearch and NovaChat into CloudScale's enterprise platform. The partnership enables CloudScale customers to access NovaMind's AI capabilities through a unified API. CloudScale will provide infrastructure support and co-marketing efforts, targeting 500+ enterprise customers in the first year.",
+    "category": "partnership",
+    "date": "2024-03-20",
+    "entities": ["NovaMind", "CloudScale", "NovaSearch", "NovaChat", "partnership"]
+  },
+  {
+    "id": "doc_008",
+    "title": "DataBridge Chooses NovaMind for Data Intelligence Platform",
+    "content": "DataBridge selected NovaMind's retrieval-augmented generation technology as the foundation for their new Data Intelligence Platform. The system combines NovaMind's natural language understanding with DataBridge's data governance expertise. DataBridge reports 60% improvement in data discovery time and 85% increase in data utilization across their customer base.",
+    "category": "partnership",
+    "date": "2024-04-10",
+    "entities": ["DataBridge", "NovaMind", "retrieval-augmented generation", "Data Intelligence"]
+  },
+  {
+    "id": "doc_009",
+    "title": "HealthFirst Deployment: AI-Powered Medical Record Retrieval",
+    "content": "NovaMind and HealthFirst, a major healthcare provider, deployed an AI system for intelligent medical record retrieval and summarization. The system uses NovaMind's NovaSearch technology to retrieve relevant medical documents and generate clinical summaries in seconds. The deployment improved physician productivity by 35% and reduced patient data retrieval errors by 78%.",
+    "category": "partnership",
+    "date": "2024-05-08",
+    "entities": ["NovaMind", "HealthFirst", "NovaSearch", "medical records", "clinical AI"]
+  },
+  {
+    "id": "doc_010",
+    "title": "NovaMind Introduces NovaVision: Multimodal AI for Document Understanding",
+    "content": "NovaMind unveiled NovaVision, a multimodal AI system that understands text and visual content in documents and images. NovaVision combines vision transformers with retrieval-augmented generation for comprehensive document analysis. In beta testing with 5 enterprise customers, NovaVision achieved 96% accuracy on complex document classification tasks.",
+    "category": "product",
+    "date": "2024-06-12",
+    "entities": ["NovaMind", "NovaVision", "multimodal", "vision transformers", "document understanding"]
+  },
+  {
+    "id": "doc_011",
+    "title": "NovaMind Series A: $15M to Accelerate Product Development",
+    "content": "NovaMind announced successful completion of its Series A funding round, raising $15 million led by TechVentures Capital. The funding will support expansion of the product team, investment in research and development, and geographic expansion. The company is valued at $75 million post-investment and plans to hire 20 new engineers and researchers.",
+    "category": "funding",
+    "date": "2023-09-18",
+    "entities": ["NovaMind", "Series A", "funding", "$15M", "TechVentures Capital"]
+  },
+  {
+    "id": "doc_012",
+    "title": "NovaMind Series B: $50M for Enterprise Scaling",
+    "content": "NovaMind closed its Series B funding round at $50 million, led by EnterpriseGrowth Partners with participation from existing investors. The capital will be deployed toward scaling infrastructure, expanding sales operations, and accelerating product innovation. NovaMind's post-money valuation reached $250 million, reflecting strong customer traction and market demand.",
+    "category": "funding",
+    "date": "2024-07-22",
+    "entities": ["NovaMind", "Series B", "funding", "$50M", "EnterpriseGrowth Partners"]
+  },
+  {
+    "id": "doc_013",
+    "title": "Technical Deep Dive: NovaMind's Hybrid Retrieval Architecture",
+    "content": "NovaMind published a technical whitepaper detailing its hybrid retrieval architecture that combines dense vector search with sparse lexical matching. The system achieves 2x faster query latency than pure vector-only approaches while maintaining 98% retrieval precision. The paper demonstrates how intelligent reranking and knowledge graph traversal improve result relevance for enterprise queries.",
+    "category": "technical",
+    "date": "2024-02-28",
+    "entities": ["NovaMind", "hybrid retrieval", "vector search", "knowledge graph", "reranking"]
+  },
+  {
+    "id": "doc_014",
+    "title": "NovaMind at AI Conference 2024: Keynote on RAG Evolution",
+    "content": "CEO Sarah Chen delivered the keynote address at AI Conference 2024, presenting NovaMind's vision for the evolution from traditional LLMs to sophisticated RAG systems. The presentation covered advances in retrieval methods, integration patterns, and real-world enterprise deployments. The talk was attended by 800+ conference participants and sparked significant industry discussion on production RAG systems.",
+    "category": "event",
+    "date": "2024-05-15",
+    "entities": ["NovaMind", "Sarah Chen", "AI Conference 2024", "RAG", "keynote"]
+  },
+  {
+    "id": "doc_015",
+    "title": "Knowledge Graph at NovaMind: Structured Intelligence for Better Retrieval",
+    "content": "NovaMind's research team published findings on using knowledge graphs as a core component of retrieval systems. The approach creates explicit entity relationships and enables semantic reasoning over structured knowledge. In production systems, knowledge graph-enhanced retrieval improved precision by 18% and recall by 24% compared to vector-only baselines.",
+    "category": "technical",
+    "date": "2024-03-30",
+    "entities": ["NovaMind", "knowledge graph", "semantic reasoning", "retrieval", "Dr. Aisha Patel"]
+  },
+  {
+    "id": "doc_016",
+    "title": "NovaMind Wins Tech Excellence Award for AI Innovation",
+    "content": "NovaMind received the prestigious Tech Excellence Award in the AI Innovation category at the 2024 Tech Summit. The award recognized the company's contributions to enterprise AI and retrieval-augmented generation technology. Judges highlighted NovaSearch's superior retrieval quality and NovaChat's customer satisfaction metrics as key differentiators.",
+    "category": "event",
+    "date": "2024-08-10",
+    "entities": ["NovaMind", "Tech Excellence Award", "AI Innovation"]
+  },
+  {
+    "id": "doc_017",
+    "title": "Technical Architecture: NovaMind's Model Training and Fine-tuning Pipeline",
+    "content": "NovaMind detailed its proprietary model training pipeline that combines continual learning with domain-specific fine-tuning. The pipeline processes customer feedback to continuously improve model performance without catastrophic forgetting. Marcus Rivera's team designed the system to train 10x faster while maintaining state-of-the-art performance across diverse domains.",
+    "category": "technical",
+    "date": "2024-04-22",
+    "entities": ["NovaMind", "Marcus Rivera", "model training", "fine-tuning", "continual learning"]
+  },
+  {
+    "id": "doc_018",
+    "title": "NovaMind Research: Efficient Transformers for Cost-Effective Inference",
+    "content": "Dr. Aisha Patel's research team published breakthrough work on efficient transformer architectures that reduce inference costs by 70% without significant accuracy loss. The techniques include attention sparsity patterns, knowledge distillation, and quantization strategies. These advances enable NovaMind customers to deploy AI systems with 5-10% of traditional computational overhead.",
+    "category": "technical",
+    "date": "2024-06-05",
+    "entities": ["Dr. Aisha Patel", "NovaMind", "transformers", "inference efficiency", "quantization"]
+  },
+  {
+    "id": "doc_019",
+    "title": "NovaMind Roadmap 2024-2025: Expanding Capabilities and Markets",
+    "content": "NovaMind announced its product roadmap including NovaVision expansion, real-time streaming RAG, and multi-agent orchestration features. The company plans to enter 8 new vertical markets including legal, finance, and manufacturing. Team expansion targets 120 employees by end of 2025, with new offices opening in London and Singapore.",
+    "category": "company",
+    "date": "2024-07-01",
+    "entities": ["NovaMind", "NovaVision", "product roadmap", "expansion"]
+  },
+  {
+    "id": "doc_020",
+    "title": "Case Study: Enterprise Transformation with NovaMind AI Platform",
+    "content": "A Fortune 500 manufacturing company deployed NovaMind's complete AI platform across 50,000 employees. The system improved operational decision-making by 45%, reduced information discovery time by 60%, and achieved ROI in 8 months. The deployment showcases the real-world impact of advanced RAG systems in large-scale enterprise environments.",
+    "category": "partnership",
+    "date": "2024-08-25",
+    "entities": ["NovaMind", "enterprise", "case study", "RAG", "manufacturing"]
+  }
+]

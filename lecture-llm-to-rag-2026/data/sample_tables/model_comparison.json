@@ -1,0 +1,16 @@
+{
+  "title": "Evolution of Large Language Models",
+  "headers": ["Model", "Year", "Parameters", "Key Innovation", "Status", "Company"],
+  "rows": [
+    ["GPT-2", "2019", "1.5B", "Unsupervised multitask learning", "Historical", "OpenAI"],
+    ["BERT", "2018", "340M", "Bidirectional pre-training", "Historical", "Google"],
+    ["GPT-3", "2020", "175B", "In-context learning with few-shot", "Historical", "OpenAI"],
+    ["LLaMA", "2023", "7B-65B", "Open-source efficiency", "Active", "Meta"],
+    ["PaLM", "2022", "540B", "Multi-task instruction following", "Superseded", "Google"],
+    ["GPT-3.5", "2022", "175B+", "Instruction tuning and RLHF", "Active", "OpenAI"],
+    ["Claude 1", "2023", "100B (approx)", "Constitutional AI training", "Superseded", "Anthropic"],
+    ["Llama 2", "2023", "7B-70B", "Improved instruction following", "Active", "Meta"],
+    ["GPT-4", "2023", "1.7T (estimated)", "Multimodal reasoning", "Frontier", "OpenAI"],
+    ["Claude 2", "2023", "137B (approx)", "Enhanced context window", "Active", "Anthropic"]
+  ]
+}
